@@ -3,6 +3,7 @@ target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 .kotlin
+./ajp_db_data/*
 
 ### IntelliJ IDEA ###
 .idea
