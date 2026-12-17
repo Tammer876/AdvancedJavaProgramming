@@ -13,6 +13,9 @@ public class Student {
     private String name;
 
     @Column(nullable = false)
+    private Integer reservationLimit;
+
+    @Column(nullable = false)
     private Integer reservationCount;
 
     public Student() {}
@@ -20,6 +23,7 @@ public class Student {
     public Student(String name) {
         this.name = name;
         this.reservationCount = 0;
+        this.reservationLimit = 3;
     }
 
     // Getters and setters
@@ -35,6 +39,14 @@ public class Student {
 
     public void setName(String name) {
         this.name = name;
+    }
+
+    public Integer getReservationLimit() {
+        return reservationLimit;
+    }
+
+    public void setReservationLimit(Integer reservationLimit) {
+        this.reservationLimit = reservationLimit;
     }
 
     public Integer getReservationCount() {

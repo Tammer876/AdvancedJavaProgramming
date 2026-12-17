@@ -1,9 +1,6 @@
 package org.ajp.model;
 
-import jakarta.annotation.Nullable;
 import jakarta.persistence.*;
-import jakarta.validation.constraints.*;
-import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "items")
@@ -15,6 +12,9 @@ public class Item
 
     @Column(nullable = false, unique = true)
     private String name;
+
+    @Column(nullable = false)
+    private Short type;
 
     public Item() {}
 
@@ -34,5 +34,13 @@ public class Item
 
     public void setName(String name) {
         this.name = name;
+    }
+
+    public Short getType() {
+        return type;
+    }
+
+    public void setType(Short type) {
+        this.type = type;
     }
 }

@@ -2,6 +2,7 @@ CREATE TABLE students
 (
     id                BIGINT AUTO_INCREMENT NOT NULL,
     name              VARCHAR(255)          NOT NULL,
+    reservation_limit INT                   NOT NULL,
     reservation_count INT                   NOT NULL,
     CONSTRAINT pk_students PRIMARY KEY (id)
 );
